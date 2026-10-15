@@ -1,7 +1,7 @@
 ==Bic 4 couleurs ==
 le '''Stylo bic quatre couleurs''' est un stylo de la marque Bic qui permet de choisir parmi 4 couleurs avec une action mécanique qui a été créée dans les années 1970.
 
-<img width="447" height="447" alt="4couleurs" src="https://github.com/user-attachments/assets/fcf665cd-2786-4bc4-b609-4052fb297c34" />
+<img width="200" height="200" alt="4couleurs" src="https://github.com/user-attachments/assets/fcf665cd-2786-4bc4-b609-4052fb297c34" />
 
 
 [[Fichier:4couleurs.jpeg|vignette|centre|stylo 4 couleurs]]
