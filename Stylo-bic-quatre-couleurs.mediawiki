@@ -1,4 +1,6 @@
-
+<p align="right">
+  <img src="https://github.com/user-attachments/assets/70e0f8b1-a7f4-475f-bc88-8d104cc040c9" alt="4couleurs" width="200" />
+</p>
 
 
 <img src="https://github.com/user-attachments/assets/70e0f8b1-a7f4-475f-bc88-8d104cc040c9" alt="4couleurs" width="200" style="float: right; margin-left: 15px;" />
