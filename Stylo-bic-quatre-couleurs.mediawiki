@@ -17,15 +17,15 @@ Le première pub faite sur ce stylo montrer que la boule supérieur permettait d
 
 Il existe à l'origine deux versions du stylo Bic 4 Couleurs : le premier, avec une base bleue, qui possède des mines de 1,0 mm, et le deuxième, avec une base rouge, qui possède des mines de 0,8 mm. Il y a eu ensuite de nombreuses autres versions, avec des éditions plus ou moins limitées. Mais le 4 Couleurs possède actuellement cinq formes différentes :
 
-Le classique, avec bleu, vert, noir et rouge.
+**Le classique, avec bleu, vert, noir et rouge.
 
-Le fun, avec cyan, violet, vert pomme et rose.
+**Le fun, avec cyan, violet, vert pomme et rose.
 
-Le sun, avec orange, jaune, rose et violet.
+**Le sun, avec orange, jaune, rose et violet.
 
-Le fluo, avec bleu, noir, rouge et jaune fluo.
+**Le fluo, avec bleu, noir, rouge et jaune fluo.
 
-Enfin, le 3 + 1 HB, avec bleu, noir, rouge et une mine de critérium.
+**le 3 + 1 HB, avec bleu, noir, rouge et une mine de critérium.
 
 
 
