@@ -14,8 +14,8 @@ On ne connais pas le créateur mais l'entreprise déclare en 2000 que c'est une 
 Le première pub faite sur ce stylo montrer que la boule supérieur permettait d'actionner les [https://fr.wikipedia.org/wiki/Jurassic_Park téléphones à cadran]. 
 <br>
 * les recharges de ce stylo peuvent etre de multiple couleur mais les plus courantes sont: 
-:-bleu
-:-noir
+**bleu
+**noir
 **il est a noté que le design des capuchons ont changer courant 2025.
 
 === Version ===
