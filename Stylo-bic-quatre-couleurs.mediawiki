@@ -1,5 +1,5 @@
 ==Bic 4 couleurs ==
-le '''Stylo bic quatre couleurs''' est un stylo capable de selectionner 4 couleur
+le '''Stylo bic quatre couleurs''' est un stylo de la marque Bic qui permet de choisir parmi 4 couleurs avec une action mécanique qui a été créée dans les années 1970.
 
 [[https://github.com/Ethanfcode/Langage-de-balisage-leg-/blob/main/4couleurs.jpeg:4couleurs.jpeg|thumb|1er stylo Bic 4 couleurs ]]
 ==Histoire==
