@@ -35,6 +35,7 @@ partie design : [https://github.com/Ethanfcode/Langage-de-balisage-leg-/blob/mai
 
 <br>
 partie Histoire : [https://fr.wikipedia.org/wiki/Bic_4_couleurs]
+<br>
 partie design : [https://fr.wikipedia.org/wiki/Bic_4_couleurs]
 
 
