@@ -1,5 +1,5 @@
-<div right >
-<img width=50 height=50 alt="4couleurs" src="https://github.com/user-attachments/assets/fcf665cd-2786-4bc4-b609-4052fb297c34"  />
+
+<img width=50 height=50 alt="4couleurs" src="https://github.com/user-attachments/assets/fcf665cd-2786-4bc4-b609-4052fb297c34" <div right> />
 
 ==Bic 4 couleurs ==
 
