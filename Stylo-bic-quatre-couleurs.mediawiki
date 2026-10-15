@@ -1,7 +1,7 @@
 ==Bic 4 couleurs ==
 le '''Stylo bic quatre couleurs''' est un stylo capable de selectionner 4 couleur
 
-[[Langage-de-balisage-leg-/blob/main/4couleurs.jpeg:4couleurs.jpeg|thumb|1er stylo Bic 4 couleurs ]]
+[[https://github.com/Ethanfcode/Langage-de-balisage-leg-/blob/main/4couleurs.jpeg:4couleurs.jpeg|thumb|1er stylo Bic 4 couleurs ]]
 ==Histoire==
 Le Bic 4 couleur a été inventé en France et commercialisé à partir d’avril 1970 ( apres un premier développement vert 1969) par le[[w:Baron Marcel Bich]]
 
