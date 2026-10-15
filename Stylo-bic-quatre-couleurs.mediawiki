@@ -32,6 +32,7 @@ Il existe à l'origine deux versions du stylo Bic 4 Couleurs : le premier, avec 
 
 == Sources==
 [https://github.com/Ethanfcode/Langage-de-balisage-leg-/blob/main/youtube-video-gif.gif wikipédia]
+<br>
 partie Histoire : [https://fr.wikipedia.org/wiki/Bic_4_couleurs]
 
 
