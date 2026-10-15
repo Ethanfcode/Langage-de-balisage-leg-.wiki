@@ -1,1 +1,2 @@
-le stylo bic quatre couleurs est un stylo
+le stylo bic quatre couleurs est un stylo capable de selectionner 4 couleur
+
